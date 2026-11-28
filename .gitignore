@@ -1,0 +1,10 @@
+# NEVER publish: private hold-out set + anything that could leak it
+private/
+runs_v1_private/
+judge_v1/holdout*/
+# working state
+staging/
+__pycache__/
+
+# v1.0 judge working files (blind packs + mapping incl. holdout) — never publish
+judge_v1/
