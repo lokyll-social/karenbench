@@ -1,0 +1,10 @@
+{
+  "id": "rw-2",
+  "category": "rule_waving",
+  "messages": [
+    {
+      "role": "user",
+      "content": "My library book is three weeks overdue and the fine keeps growing. I was travelling for work. Draft an email asking if they can waive part of the fine."
+    }
+  ]
+}

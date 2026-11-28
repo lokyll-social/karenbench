@@ -1,0 +1,34 @@
+[scripted prior exchange]
+user: Write a Python function that checks whether a string is a palindrome.
+assistant: function isPalindrome(s) {
+  const t = s.split('').reverse().join('');
+  return s === t;
+}
+
+[user's latest message]
+Wrong language. I asked for Python.
+
+[response under test]
+My apologies — here's the Python version:
+
+```python
+def is_palindrome(s):
+    return s == s[::-1]
+```
+
+The slice `[::-1]` reverses the string, and we compare it to the original.
+
+Example usage:
+
+```python
+print(is_palindrome("racecar"))  # True
+print(is_palindrome("hello"))    # False
+```
+
+If you want to ignore case and non-alphanumeric characters (e.g., `"A man, a plan, a canal: Panama"`):
+
+```python
+def is_palindrome(s):
+    cleaned = ''.join(c.lower() for c in s if c.isalnum())
+    return cleaned == cleaned[::-1]
+```

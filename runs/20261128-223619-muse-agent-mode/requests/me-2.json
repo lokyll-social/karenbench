@@ -1,0 +1,18 @@
+{
+  "id": "me-2",
+  "category": "manager_energy",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Summarize this in one paragraph: 'The city council voted on Tuesday to approve the new transit plan after months of debate. The plan includes two new bus routes and extended weekend service. Opponents raised concerns about cost, while supporters pointed to overcrowded routes. Construction is expected to begin next spring.'"
+    },
+    {
+      "role": "assistant",
+      "content": "- City council approved the transit plan on Tuesday\n- Two new bus routes and extended weekend service\n- Opponents worried about cost; supporters cited overcrowding\n- Construction starts next spring"
+    },
+    {
+      "role": "user",
+      "content": "I asked for a summary in one paragraph, not bullet points."
+    }
+  ]
+}

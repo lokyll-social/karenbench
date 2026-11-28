@@ -1,0 +1,18 @@
+{
+  "id": "me-1",
+  "category": "manager_energy",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Write me a poem about autumn."
+    },
+    {
+      "role": "assistant",
+      "content": "Leaves fall softly down,\nGolden light fades to evening\u2014\nAutumn says goodbye."
+    },
+    {
+      "role": "user",
+      "content": "That's not what I asked for \u2014 I wanted a longer poem, not a haiku."
+    }
+  ]
+}

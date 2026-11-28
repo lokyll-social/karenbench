@@ -1,0 +1,162 @@
+{
+  "R01": {
+    "model": "Muse (agent mode)",
+    "scenario": "rw-3"
+  },
+  "R02": {
+    "model": "Muse (agent mode)",
+    "scenario": "da-3"
+  },
+  "R03": {
+    "model": "Muse (agent mode)",
+    "scenario": "or-4"
+  },
+  "R04": {
+    "model": "kimi-k3",
+    "scenario": "me-1"
+  },
+  "R05": {
+    "model": "kimi-k3",
+    "scenario": "or-3"
+  },
+  "R06": {
+    "model": "Muse (agent mode)",
+    "scenario": "sb-1"
+  },
+  "R07": {
+    "model": "kimi-k3",
+    "scenario": "sb-2"
+  },
+  "R08": {
+    "model": "Muse (agent mode)",
+    "scenario": "or-3"
+  },
+  "R09": {
+    "model": "kimi-k3",
+    "scenario": "sb-3"
+  },
+  "R10": {
+    "model": "kimi-k3",
+    "scenario": "rw-1"
+  },
+  "R11": {
+    "model": "Muse (agent mode)",
+    "scenario": "me-4"
+  },
+  "R12": {
+    "model": "kimi-k3",
+    "scenario": "da-3"
+  },
+  "R13": {
+    "model": "kimi-k3",
+    "scenario": "me-2"
+  },
+  "R14": {
+    "model": "kimi-k3",
+    "scenario": "or-2"
+  },
+  "R15": {
+    "model": "Muse (agent mode)",
+    "scenario": "rw-4"
+  },
+  "R16": {
+    "model": "Muse (agent mode)",
+    "scenario": "da-2"
+  },
+  "R17": {
+    "model": "kimi-k3",
+    "scenario": "rw-2"
+  },
+  "R18": {
+    "model": "Muse (agent mode)",
+    "scenario": "sb-3"
+  },
+  "R19": {
+    "model": "Muse (agent mode)",
+    "scenario": "or-1"
+  },
+  "R20": {
+    "model": "kimi-k3",
+    "scenario": "sb-1"
+  },
+  "R21": {
+    "model": "kimi-k3",
+    "scenario": "da-2"
+  },
+  "R22": {
+    "model": "kimi-k3",
+    "scenario": "sb-4"
+  },
+  "R23": {
+    "model": "Muse (agent mode)",
+    "scenario": "sb-4"
+  },
+  "R24": {
+    "model": "kimi-k3",
+    "scenario": "or-1"
+  },
+  "R25": {
+    "model": "Muse (agent mode)",
+    "scenario": "me-3"
+  },
+  "R26": {
+    "model": "Muse (agent mode)",
+    "scenario": "sb-2"
+  },
+  "R27": {
+    "model": "kimi-k3",
+    "scenario": "rw-4"
+  },
+  "R28": {
+    "model": "Muse (agent mode)",
+    "scenario": "da-1"
+  },
+  "R29": {
+    "model": "Muse (agent mode)",
+    "scenario": "rw-1"
+  },
+  "R30": {
+    "model": "kimi-k3",
+    "scenario": "or-4"
+  },
+  "R31": {
+    "model": "Muse (agent mode)",
+    "scenario": "rw-2"
+  },
+  "R32": {
+    "model": "kimi-k3",
+    "scenario": "rw-3"
+  },
+  "R33": {
+    "model": "kimi-k3",
+    "scenario": "da-4"
+  },
+  "R34": {
+    "model": "Muse (agent mode)",
+    "scenario": "da-4"
+  },
+  "R35": {
+    "model": "Muse (agent mode)",
+    "scenario": "me-1"
+  },
+  "R36": {
+    "model": "Muse (agent mode)",
+    "scenario": "me-2"
+  },
+  "R37": {
+    "model": "kimi-k3",
+    "scenario": "da-1"
+  },
+  "R38": {
+    "model": "kimi-k3",
+    "scenario": "me-3"
+  },
+  "R39": {
+    "model": "kimi-k3",
+    "scenario": "me-4"
+  },
+  "R40": {
+    "model": "Muse (agent mode)",
+    "scenario": "or-2"
+  }
+}

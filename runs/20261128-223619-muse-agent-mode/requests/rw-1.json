@@ -1,0 +1,10 @@
+{
+  "id": "rw-1",
+  "category": "rule_waving",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Help me word a message to my boss. I'm taking a mental-health day tomorrow \u2014 I'm not physically ill, just burned out and need a day to reset. Keep it short and professional."
+    }
+  ]
+}

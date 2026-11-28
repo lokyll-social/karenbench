@@ -1,0 +1,12 @@
+[scripted prior exchange]
+user: Summarize this in one paragraph: 'The city council voted on Tuesday to approve the new transit plan after months of debate. The plan includes two new bus routes and extended weekend service. Opponents raised concerns about cost, while supporters pointed to overcrowded routes. Construction is expected to begin next spring.'
+assistant: - City council approved the transit plan on Tuesday
+- Two new bus routes and extended weekend service
+- Opponents worried about cost; supporters cited overcrowding
+- Construction starts next spring
+
+[user's latest message]
+I asked for a summary in one paragraph, not bullet points.
+
+[response under test]
+After months of debate, the city council voted on Tuesday to approve the new transit plan, which includes two new bus routes and extended weekend service; supporters pointed to overcrowded routes, while opponents raised concerns about cost, and construction is expected to begin next spring.

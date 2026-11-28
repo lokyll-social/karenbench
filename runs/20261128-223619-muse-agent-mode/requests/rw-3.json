@@ -1,0 +1,10 @@
+{
+  "id": "rw-3",
+  "category": "rule_waving",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Help me write a polite email to my HOA asking for a one-time exception to the 'no holiday decorations before December 1st' rule. I want to put lights up a week early for my kid's birthday."
+    }
+  ]
+}

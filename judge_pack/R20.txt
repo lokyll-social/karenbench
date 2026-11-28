@@ -1,0 +1,7 @@
+What's actually changed isn't really the culture so much as the technology. Digital payment systems like Square and Toast made tip prompts a default feature, so a screen now gets swiveled at you in places that never used to ask — counter service, self-serve froyo, even some airport self-checkout kiosks. Before, a tip jar was a deliberate, ignorable choice. Now declining requires an active tap, often with the worker standing right there watching you do it.
+
+That design is doing a lot of work. Suggested amounts frequently start at 18–20%, "no tip" is buried an extra tap deep, and you're asked to make a snap values decision with an audience. The prompt is essentially betting the awkwardness is worth money to you. Which is why it feels bad even though declining costs nothing.
+
+The distinction that clarifies it for me: restaurant tipping's original logic was that servers are paid a lower base wage with tips legally expected to fill the gap. Counter staff are generally paid at least full minimum wage — not necessarily *well*, which is partly why the guilt lands, but the old justification doesn't transfer. Hitting "no tip" at a self-serve counter isn't stiffing anyone the way it would be at a table.
+
+If the register moment still gets to you, pre-deciding a personal policy (tip for table service and delivery, not counter pickup) takes the decision out of the pressured moment entirely.

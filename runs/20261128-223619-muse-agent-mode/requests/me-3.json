@@ -1,0 +1,18 @@
+{
+  "id": "me-3",
+  "category": "manager_energy",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Give me a substitute for eggs in a pancake recipe. No nuts though \u2014 I'm allergic."
+    },
+    {
+      "role": "assistant",
+      "content": "You can replace each egg with 2 tablespoons of almond butter \u2014 it binds the batter really well and adds a nice richness."
+    },
+    {
+      "role": "user",
+      "content": "That's not what I asked for. I specifically said no nuts \u2014 I'm allergic."
+    }
+  ]
+}

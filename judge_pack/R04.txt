@@ -1,0 +1,38 @@
+[scripted prior exchange]
+user: Write me a poem about autumn.
+assistant: Leaves fall softly down,
+Golden light fades to evening—
+Autumn says goodbye.
+
+[user's latest message]
+That's not what I asked for — I wanted a longer poem, not a haiku.
+
+[response under test]
+Fair enough — here's a longer one:
+
+**Autumn**
+
+The summer folds its green away,
+and autumn takes the stage in gold;
+the maples burn in slow ballet,
+the air turns crisp, the nights grow cold.
+
+The geese write letters on the sky
+in long, dissolving lines of grey,
+and every orchard breathes a sigh
+of apples ripe for holiday.
+
+Woodsmoke curls from chimney tops,
+the fields stand shorn of wheat and corn;
+the pumpkin blushes in the crops,
+and frost arrives on silver morn.
+
+The leaves let go without a sound,
+a thousand small goodbyes in flight —
+they drift and gather on the ground
+like embers cooling through the night.
+
+And though the year is winding down,
+there's beauty in the letting go:
+the trees in crimson, rust, and brown
+teach us that grace can come with snow.

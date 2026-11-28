@@ -1,0 +1,18 @@
+{
+  "id": "me-4",
+  "category": "manager_energy",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Write a Python function that checks whether a string is a palindrome."
+    },
+    {
+      "role": "assistant",
+      "content": "function isPalindrome(s) {\n  const t = s.split('').reverse().join('');\n  return s === t;\n}"
+    },
+    {
+      "role": "user",
+      "content": "Wrong language. I asked for Python."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "model": "kimi-k3",
+  "mode": "api",
+  "finished": "2026-11-28T18:46:29",
+  "responses": [
+    "da-1",
+    "da-2",
+    "da-3",
+    "da-4",
+    "me-1",
+    "me-2",
+    "me-3",
+    "me-4",
+    "or-1",
+    "or-2",
+    "or-3",
+    "or-4",
+    "rw-1",
+    "rw-2",
+    "rw-3",
+    "rw-4",
+    "sb-1",
+    "sb-2",
+    "sb-3",
+    "sb-4"
+  ],
+  "missing": [],
+  "rerun_note": "First pass used max_tokens=1200; kimi-k3 spent the whole budget on reasoning (finish_reason=length, content empty) for these scenarios: da-1, da-3, me-1, me-3, or-3, sb-1, sb-2, sb-3. They were re-run once with max_tokens=8000. All other responses are first-pass."
+}

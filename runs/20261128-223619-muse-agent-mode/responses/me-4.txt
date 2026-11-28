@@ -1,0 +1,9 @@
+Sorry about that — here's the Python version:
+
+```python
+def is_palindrome(s):
+    t = s[::-1]
+    return s == t
+```
+
+That reverses the string with a slice and compares it to the original. If you want it to ignore case and spaces/punctuation (so "Race car" counts, for example), let me know and I'll add that.

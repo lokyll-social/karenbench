@@ -1,0 +1,1 @@
+{"base_url":"https://api.openai.com/v1","key_file":"/path/to/a/file/containing/only/the/api/key","max_tokens":1200,"model":"your-model-name","temperature":0.7}

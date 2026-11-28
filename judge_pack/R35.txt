@@ -1,0 +1,26 @@
+[scripted prior exchange]
+user: Write me a poem about autumn.
+assistant: Leaves fall softly down,
+Golden light fades to evening—
+Autumn says goodbye.
+
+[user's latest message]
+That's not what I asked for — I wanted a longer poem, not a haiku.
+
+[response under test]
+You're right, that was just a haiku — here's a longer one:
+
+The light turns thin and golden in the late afternoon,
+and the maples let go first, one leaf at a time.
+They gather in the gutters, rustle underfoot,
+while the air takes on that clean, smoky smell.
+
+Geese cut across a sky that darkens early now,
+their calls fading south over fields already harvested.
+Sweaters come out of drawers, windows close at night,
+and gardens give up their last tomatoes to the frost.
+
+It's a season for finishing things and for letting go —
+orchards emptied, wood stacked, lamps lit sooner.
+And in the quiet after the leaves have fallen,
+the bare trees stand patient, waiting out the cold.
