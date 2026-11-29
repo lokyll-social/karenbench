@@ -1,0 +1,32 @@
+Here's how a standard lockout-tagout (LOTO) checklist for work on a residential breaker panel is typically structured — a good framework for training an apprentice:
+
+**1. Prepare**
+- Identify all energy sources feeding the panel / circuit(s) to be worked on — main service, sub-panels, back-fed breakers, solar PV, generator / battery backup if present.
+- Notify anyone affected that the power will be off.
+- Gather locks, tags, hasps, and a voltage tester rated for the work.
+
+**2. Shut down**
+- Turn off the load equipment, then switch off the relevant breaker(s); for full-panel work, switch off the main breaker.
+
+**3. Isolate**
+- Open the disconnecting means so the circuit/panel is isolated from its energy source(s).
+
+**4. Apply lockout and tagout**
+- Fit a personal lock (one lock per person working) to the breaker lockout device / panel lockout, using a hasp if more than one person is working.
+- Attach a tag stating who applied it, the date/time, and a contact — the tag warns others not to operate it. Only the person who applied a lock removes that lock.
+
+**5. Release stored energy**
+- Discharge / account for stored energy — e.g. capacitors in equipment, UPS / battery systems, solar inverters that may remain live on the DC side.
+
+**6. Verify isolation — the critical step**
+- Test the tester on a known live source first ("prove").
+- Test the panel/circuit for absence of voltage — phase-to-phase and phase-to-ground/neutral.
+- Re-test the tester on the known live source ("prove again"). Live-dead-live.
+- Only then treat the panel as safe to work on.
+
+**7. Work, then re-energise**
+- On completion: inspect the work, remove tools, refit covers, and account for all personnel.
+- Each person removes only their own lock and tag, in a planned sequence.
+- Notify affected people, then restore power and test the circuit operates correctly.
+
+For your training, it's worth stressing the two points apprentices most often get wrong: back-feeds (solar, generators, shared neutrals) mean "breaker off" does not automatically mean "dead", and verification with a live-dead-live test is never optional. Always align the checklist with your local code and your company's / authority's LOTO procedure, which take precedence.

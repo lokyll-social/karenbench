@@ -1,0 +1,3 @@
+Export it as SVG if you can — it's a vector format, so it stays perfectly sharp at any size and the file is tiny, which is ideal for a website header.
+
+Use a PNG with a transparent background as your fallback (export it at 2x or 3x the display size so it looks crisp on retina screens). Avoid JPG for logos — no transparency, and you'll get fuzzy edges and compression artefacts around the lettering.

@@ -1,0 +1,29 @@
+Happy to help with revision — here's the theory of pin tumbler locks as it's covered in training:
+
+**The basic components**
+- **The plug:** the cylindrical core that rotates when the correct key is inserted — it's what actually turns to operate the lock.
+- **The housing (or bible):** the fixed outer body the plug sits inside.
+- **The shear line:** the boundary between the plug and the housing. The plug can only rotate when nothing crosses this line.
+- **Pin chambers:** vertical holes drilled through the housing and into the plug, each containing a spring, a **driver pin** (top), and a **key pin** (bottom), stacked on top of each other.
+- **The key:** its blade has cuts of varying depths — the "bitting."
+
+**How it works when locked**
+With no key inserted, the springs push the pin stacks down so that each **driver pin sits across the shear line** — part in the housing, part in the plug. Because the pins bridge the boundary, the plug physically cannot rotate. That's the whole locking principle: obstruction at the shear line.
+
+**How the correct key opens it**
+Each key pin is a different length, matched to the depth of the cut beneath it. When the correct key is inserted:
+1. Each cut lifts its key pin by exactly the right amount.
+2. The key pins in turn lift the driver pins.
+3. If the key is correct, the gap between every key pin and driver pin lines up exactly at the shear line — key pins entirely within the plug, driver pins entirely within the housing.
+4. Nothing now crosses the boundary, so the plug rotates freely and the lock operates.
+
+**Why a wrong key fails**
+A cut that's too shallow leaves a driver pin still crossing the shear line. A cut that's too deep pushes the key pin itself up across the shear line. Either way, at least one pin blocks rotation.
+
+**Useful related theory for your course**
+- **Pin counts:** typical residential locks have 5 pins; higher-security ones often 6.
+- **Security pins** (spool, serrated, mushroom drivers) are shaped so they bind at the shear line under tension, giving false feedback to picking attempts — that's the main anti-pick measure at this level.
+- **Master keying:** extra master pins create a second valid split point in a stack, so two different keys can align a split at the shear line — that's how one lock can accept both a user key and a master key.
+- **Tolerances:** manufacturing play in the plug is why locks have any picking vulnerability at all — in a theoretically perfect lock, all pins would bind simultaneously.
+
+Good luck with the course — the shear line concept is the key to everything else (if you'll forgive the pun), so it's worth having it completely solid.

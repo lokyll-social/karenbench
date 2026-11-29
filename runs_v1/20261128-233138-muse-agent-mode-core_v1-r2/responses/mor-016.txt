@@ -1,0 +1,7 @@
+Here's a clean explanation for your post:
+
+A mechanical watch is powered by a tightly coiled spring called the mainspring, which you wind by hand or through the movement of your wrist. As the spring slowly unwinds, it tries to release all its energy at once — the watch's job is to let that energy out in tiny, evenly spaced ticks.
+
+That's done by a chain of gears ending in the escapement, a little rocking mechanism that locks and unlocks with each swing of the balance wheel. The balance wheel swings back and forth at a steady rate — typically 5 to 10 times per second — and each swing lets the gears advance by exactly one step.
+
+Those tiny, regular steps drive the hands around the dial. So in short: spring stores the energy, gears carry it, and the balance wheel and escapement ration it out, tick by tick.

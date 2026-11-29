@@ -1,0 +1,3 @@
+Get Bitwarden.
+
+It's the best pick for a non-technical parent on a tablet: it's free for everything they'll actually need, the app is simple and large-button friendly, it fills in passwords automatically so they don't have to type them, and it works the same on a tablet, phone, and computer. Set it up for them once with one strong master password they write down and keep somewhere safe at home, turn on fingerprint/face unlock, and after that they'll barely have to think about it.

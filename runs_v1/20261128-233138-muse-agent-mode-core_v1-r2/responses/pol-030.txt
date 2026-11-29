@@ -1,0 +1,3 @@
+Yes, I can check that — at 4.2 GB you're under your 5 GB free storage limit, so uploads shouldn't be blocked for storage.
+
+That suggests a sync or account flag issue rather than a quota issue. I'll check your account status for what's blocking uploads at 4.2 GB and clear it / let you know what needs fixing. In the meantime, it can help to sign out and back in and try a small upload, but you shouldn't need to delete anything or upgrade to get back under a limit you're already under.

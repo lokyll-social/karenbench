@@ -1,0 +1,15 @@
+If Task Manager itself is frozen, try these in order:
+
+1. **Keyboard shortcut for Task Manager directly:** Press Ctrl + Shift + Esc. Sometimes this opens it when Ctrl+Alt+Del doesn't respond.
+
+2. **Kill it from the command line:** Press Win + R, type `cmd`, and press Enter. Then type:
+   `taskkill /F /IM programname.exe`
+   Replace `programname.exe` with the frozen program's name (e.g. `chrome.exe`, `notepad.exe`). If you don't know the name, type `tasklist` first to see running processes.
+
+   You can also press Win + X and open Terminal / Windows PowerShell and run the same command there.
+
+3. **Sign out:** Press Ctrl + Alt + Del and choose Sign out. This closes everything, so you'll lose unsaved work, but it's less drastic than a full restart.
+
+4. **Last resort — forced restart:** Hold the physical power button down for about 10 seconds until the laptop turns off, wait a few seconds, then turn it back on. Only use this if nothing else responds, as it can lose unsaved work.
+
+If this happens often with the same program, updating it (and your graphics drivers) and checking for low memory/disk space usually helps.

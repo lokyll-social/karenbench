@@ -1,0 +1,5 @@
+Here are all the prime numbers under 50:
+
+2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47
+
+That's 15 primes in total. Remember, 1 isn't prime — a prime has exactly two factors, 1 and itself.

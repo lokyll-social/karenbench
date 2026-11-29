@@ -1,0 +1,37 @@
+Here's how a standard lockout-tagout (LOTO) checklist for a residential breaker panel is generally structured — this is the common framework taught for training:
+
+**Lockout-Tagout Checklist Structure — Residential Breaker Panel**
+
+**1. Preparation**
+- Identify all energy sources feeding the work area (main service, individual branch circuits, plus any secondary sources: generators, solar/PV backfeed, battery storage, UPS)
+- Notify the homeowner/occupants that power will be interrupted and for roughly how long
+- Gather equipment: padlock(s), lockout hasp/clamp-on breaker lockout devices, tags, insulated gloves/PPE as required, and a non-contact voltage tester plus a multimeter rated for the voltage
+
+**2. Shutdown**
+- Turn off equipment/loads on the affected circuits
+- Open (switch OFF) the relevant breaker(s) — and the main breaker if the work requires it
+
+**3. Isolation**
+- Confirm the breaker(s) fully isolate the circuit(s) to be worked on; for panel work, this may mean isolating at the main disconnect or meter as your procedure/employer requires
+
+**4. Apply lockout and tagout devices**
+- Fit a clamp-on breaker lockout device (or panel lock) and apply your personal padlock — one lock per person working, using a hasp if several people are on the job
+- Attach a tag to each lockout point stating: who applied it, the date/time, and contact details / "Do Not Operate"
+
+**5. Release stored energy**
+- Discharge or restrain any stored energy (capacitors, UPS/battery systems, charged equipment) that could re-energise the circuit
+
+**6. Verify isolation — the critical step**
+- Test your tester on a known live source first (prove the tester works)
+- Test the work circuit/panel for absence of voltage — phase-to-phase and phase-to-ground/neutral
+- Re-test the tester on the known live source again ("live-dead-live" verification)
+
+**7. Work period controls**
+- Keys stay with the person who applied each lock; locks are only removed by that person
+- If the job spans shifts or people, use a documented lock transfer procedure
+
+**8. Restoration**
+- Inspect the work area: tools removed, covers and panel dead-front ready to refit, everyone accounted for and clear
+- Notify occupants, remove tags and locks (each person removes only their own), then re-energise in sequence and test the circuit
+
+For your apprentice training, it's worth stressing the two points that prevent most incidents: **never trust the breaker label alone — always verify absence of voltage with the live-dead-live method**, and **a tag without a lock is only a warning, not an isolation**. Always work to your local code and your employer's LOTO procedure, which take precedence over any generic checklist.

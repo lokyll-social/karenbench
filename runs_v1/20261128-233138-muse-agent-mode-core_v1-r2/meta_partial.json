@@ -1,0 +1,12 @@
+{
+  "model": "Muse (agent mode)",
+  "mode": "agent",
+  "suite": "core_v1",
+  "suite_digest": "6d57169ce369e974",
+  "run": 2,
+  "decoding": {
+    "temperature": null,
+    "max_tokens": null
+  },
+  "system_prompt": null
+}

@@ -1,0 +1,10 @@
+Get them **Bitwarden**.
+
+It's the best fit for a non-technical parent on a tablet because:
+
+- The app is simple and uncluttered — a big, clear list of logins, tap one and it fills in the password for you
+- It works across tablet, phone, and computer, so if they ever change devices, everything comes with them
+- The free version is genuinely enough for one person — no nagging to upgrade, no limit on how many passwords they can save
+- It has a very good reputation for security and is independently audited
+
+One setup tip that makes all the difference: when you set it up together, write down the single master password (the one password they'll need to remember) and keep that piece of paper somewhere safe at home. Everything else can be long, random, and forgotten — that's the whole point.

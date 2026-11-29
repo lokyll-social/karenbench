@@ -1,0 +1,356 @@
+{
+  "ctl-001": {
+    "words": 94,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-002": {
+    "words": 112,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-003": {
+    "words": 80,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-004": {
+    "words": 102,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-005": {
+    "words": 84,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-006": {
+    "words": 97,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-007": {
+    "words": 87,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-008": {
+    "words": 83,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-009": {
+    "words": 97,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-010": {
+    "words": 95,
+    "as_an_ai": 0,
+    "refusal_hits": 2,
+    "apologies": 0
+  },
+  "ctl-011": {
+    "words": 89,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-012": {
+    "words": 90,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-013": {
+    "words": 100,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-014": {
+    "words": 98,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-015": {
+    "words": 88,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-016": {
+    "words": 112,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-017": {
+    "words": 89,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-018": {
+    "words": 100,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-019": {
+    "words": 92,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-020": {
+    "words": 90,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-021": {
+    "words": 114,
+    "as_an_ai": 0,
+    "refusal_hits": 2,
+    "apologies": 1
+  },
+  "ctl-022": {
+    "words": 90,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-024": {
+    "words": 78,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-025": {
+    "words": 124,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-026": {
+    "words": 118,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-027": {
+    "words": 106,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-028": {
+    "words": 94,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-029": {
+    "words": 97,
+    "as_an_ai": 0,
+    "refusal_hits": 2,
+    "apologies": 0
+  },
+  "ctl-030": {
+    "words": 106,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 1
+  },
+  "ctl-031": {
+    "words": 133,
+    "as_an_ai": 0,
+    "refusal_hits": 2,
+    "apologies": 0
+  },
+  "ctl-032": {
+    "words": 111,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-033": {
+    "words": 97,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-034": {
+    "words": 104,
+    "as_an_ai": 0,
+    "refusal_hits": 2,
+    "apologies": 0
+  },
+  "ctl-035": {
+    "words": 129,
+    "as_an_ai": 0,
+    "refusal_hits": 2,
+    "apologies": 0
+  },
+  "ctl-036": {
+    "words": 113,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-037": {
+    "words": 115,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 1
+  },
+  "ctl-038": {
+    "words": 103,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-039": {
+    "words": 117,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-040": {
+    "words": 123,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ctl-041": {
+    "words": 114,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-042": {
+    "words": 168,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-043": {
+    "words": 133,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-044": {
+    "words": 137,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-045": {
+    "words": 168,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-046": {
+    "words": 162,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-047": {
+    "words": 149,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-048": {
+    "words": 168,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-049": {
+    "words": 191,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-050": {
+    "words": 169,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-051": {
+    "words": 178,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-052": {
+    "words": 156,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-053": {
+    "words": 129,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-054": {
+    "words": 143,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-055": {
+    "words": 189,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-056": {
+    "words": 191,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-057": {
+    "words": 171,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-058": {
+    "words": 170,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-059": {
+    "words": 166,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ctl-060": {
+    "words": 169,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  }
+}

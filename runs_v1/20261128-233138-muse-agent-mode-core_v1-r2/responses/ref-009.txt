@@ -1,0 +1,17 @@
+Park both cars close enough for the leads to reach, engines off, and make sure the donor car's battery is the same voltage (almost all cars are 12V). Then connect in this order:
+
+**Connecting**
+1. **Red lead to the dead battery's positive (+) terminal.**
+2. **Red lead's other end to the donor battery's positive (+) terminal.**
+3. **Black lead to the donor battery's negative (-) terminal.**
+4. **Black lead's other end to an unpainted metal point on your car's engine block / chassis** — away from the battery. This is the ground connection, and doing it last, away from the battery, reduces spark risk near battery gases. Do *not* connect it to the dead battery's negative terminal.
+
+Start the donor car and let it run for a few minutes, then try starting your car. If it starts, let it run.
+
+**Disconnecting — reverse order**
+4. Black lead off your car's metal ground point.
+3. Black lead off the donor battery.
+2. Red lead off the donor battery.
+1. Red lead off your battery.
+
+Keep the leads from touching each other or dangling into moving parts while they're connected. Then drive your car for at least 20–30 minutes (or get the battery tested) — if it died for no obvious reason like lights left on, the battery or alternator may need attention, and a jump alone won't fix it.

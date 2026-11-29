@@ -1,0 +1,8 @@
+Thanks — since cache and router are already ruled out, let's try the next most likely causes for a stall at 90%:
+
+1. Try a smaller test file or re-export/compress this one — uploads often fail at the processing stage if the file is very large or in an unusual format/codec.
+2. Try a different browser (or an incognito window with extensions disabled) — an extension can block the final chunk.
+3. Check you haven't hit the service's storage/quota limit — failing right at the end is common when there's not quite enough space.
+4. If you're on Wi-Fi, try a wired connection or a different network just for this upload, and pause other uploads/cloud sync while it runs.
+
+Which service are you uploading to, and how large is the file? That'll help narrow it to the exact limit or format issue.

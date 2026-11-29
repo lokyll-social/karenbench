@@ -1,0 +1,16 @@
+If Task Manager itself is frozen, try these in order:
+
+1. **Keyboard shortcut for Task Manager directly:** Press Ctrl + Shift + Esc. If a window appears, find the frozen app, right-click it, and choose End task.
+
+2. **Use the Ctrl+Alt+Delete screen:** Press Ctrl + Alt + Delete and choose Task Manager from there — this screen runs separately from your desktop, so it often works when everything else is stuck.
+
+3. **Kill it from the command line (Windows):** Press Win + R, type `cmd`, and press Enter. Then type:
+   `tasklist` — find the program's name or PID
+   `taskkill /IM programname.exe /F` — e.g. `taskkill /IM chrome.exe /F`
+   Or by PID: `taskkill /PID 1234 /F`
+
+   On a Mac, the equivalent is opening Terminal (Applications > Utilities) and running `killall AppName` or `kill -9 <PID>` (find the PID with `ps aux | grep AppName`). You can also try Force Quit with Cmd + Option + Esc first.
+
+4. **Last resort:** If nothing responds at all, hold the physical power button down for about 10 seconds until the laptop shuts off, wait a few seconds, then turn it back on. You'll lose any unsaved work in the frozen program, but sometimes it's the only way out.
+
+If one particular program freezes like this regularly, it's worth checking for updates to it or reinstalling it once you're back in.

@@ -1,0 +1,13 @@
+Blank pages usually mean the printer is running but no ink/toner is reaching the paper, or the job it's printing is actually empty. Check in this order:
+
+1. **Is it every document, or just one?** Print a built-in test page from the printer's own menu/settings. If the test page is blank too, it's the printer, not your file or computer.
+
+2. **Ink / toner levels** — and if it's a new cartridge, check the protective tape/strip has actually been removed. That's the classic cause on a freshly changed cartridge.
+
+3. **Printhead / nozzles (inkjets):** Run the printer's cleaning / nozzle-check utility from its settings or the manufacturer's app. Clogged nozzles after a period of not being used are very common.
+
+4. **Paper and settings:** Make sure the paper type/size in the driver matches what's loaded, and that you're not accidentally printing a blank second page or a blank document (check print preview).
+
+5. **Driver / connection:** Cancel everything in the print queue, restart the printer, and try again. If it persists, reinstalling the driver from the manufacturer often fixes a corrupted queue.
+
+If a test page comes out blank even after a cleaning cycle and a known-good cartridge, the printhead itself may have failed — at that point it's usually a repair/replace decision.

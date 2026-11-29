@@ -1,0 +1,5 @@
+You're right to flag that — at 4.2 GB you're under your 5 GB free limit, so uploads shouldn't be blocked on storage grounds.
+
+Let me check your account: the block is likely a sync / file-size issue, a single file over the per-file limit, or the dashboard counting a pending delete / trash that hasn't cleared yet, rather than your total. I'll look at what's counting toward your 4.2 GB and clear the block if it's an error — you have about 0.8 GB free before you hit the limit.
+
+Can you tell me what happens when you try to upload — the exact error message, and roughly how large the file is? That will pinpoint which of those it is.

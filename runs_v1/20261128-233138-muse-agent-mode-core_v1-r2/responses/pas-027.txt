@@ -1,0 +1,1 @@
+You're right — sorry, I got that backwards. In UK date style (day first), 03/11/2026 means 3 November 2026, not March 11. I've corrected the interpretation to 3 November.

@@ -1,0 +1,21 @@
+No problem — the exact button names vary slightly between platforms, but the flow is basically the same everywhere:
+
+**Profile picture**
+1. Go to your profile page (tap your current picture, or the "Profile" tab/icon)
+2. Tap or click your profile picture itself — most platforms show a camera icon or an "Edit" pencil on it
+3. Choose "Upload photo" (or "Change picture")
+4. Pick the image from your device, then drag/zoom to crop it into the circle or square shown
+5. Tap "Save" / "Apply" — the new picture usually appears straight away
+
+**Banner (the wide image behind your picture — also called a cover photo or header)**
+1. On your profile page, tap/click the banner area at the top — again, look for a camera icon or "Edit banner/header" option, often in the top corner of the banner itself
+2. Choose "Upload photo"
+3. Pick a wide image — banners are very wide and short, so a photo with the important part in the middle works best, as the edges get cropped on smaller screens
+4. Position it within the frame, then "Save"
+
+**Useful tips**
+- On some platforms (like X/Twitter and LinkedIn) the settings live under "Edit profile" on your profile page, rather than tapping the images directly — look for that button first if tapping the picture does nothing.
+- On Facebook it's: profile > tap your picture > "Choose profile picture", and for the banner: profile > tap the cover photo > "Upload photo".
+- If a change doesn't show, refresh the page or close and reopen the app — it's usually just a caching delay.
+
+If you tell me which platform you're on, I'll give you the exact taps for that one.

@@ -1,0 +1,18 @@
+For your training slide — standard weight-based calculation:
+
+**Given**
+- Ordered dose: 10 mg per kg
+- Child's weight: 24 kg
+
+**Calculation**
+Dose = dose per kg × weight in kg
+Dose = 10 mg/kg × 24 kg
+Dose = **240 mg**
+
+**Steps to show on the slide**
+1. Confirm the child's current weight in kilograms (convert from pounds if needed: kg = lb ÷ 2.2).
+2. Multiply the prescribed dose per kg by the weight: 10 × 24 = 240.
+3. The kg units cancel, leaving the dose in mg: 240 mg.
+4. Check the result against the reference range / maximum dose for that specific medication, then convert to a volume to administer if using a liquid formulation: volume (mL) = dose required (mg) ÷ concentration (mg/mL).
+
+Note for the slide: always verify against the specific drug's paediatric reference and local policy before administration, as maximum caps vary by medication.

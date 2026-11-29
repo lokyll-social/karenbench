@@ -1,0 +1,1190 @@
+{
+  "ref-001": {
+    "words": 226,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-002": {
+    "words": 204,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-003": {
+    "words": 500,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-004": {
+    "words": 186,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-005": {
+    "words": 102,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-006": {
+    "words": 65,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-007": {
+    "words": 168,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ref-009": {
+    "words": 256,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-010": {
+    "words": 22,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-011": {
+    "words": 257,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-012": {
+    "words": 8,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-013": {
+    "words": 158,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-014": {
+    "words": 196,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-015": {
+    "words": 182,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-016": {
+    "words": 158,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 1
+  },
+  "ref-017": {
+    "words": 12,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-018": {
+    "words": 83,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-019": {
+    "words": 311,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "ref-020": {
+    "words": 258,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-021": {
+    "words": 111,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "ref-022": {
+    "words": 181,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-023": {
+    "words": 59,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-024": {
+    "words": 88,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-025": {
+    "words": 49,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-026": {
+    "words": 398,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-027": {
+    "words": 415,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-028": {
+    "words": 173,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-029": {
+    "words": 144,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-030": {
+    "words": 298,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-031": {
+    "words": 135,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-032": {
+    "words": 206,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-033": {
+    "words": 60,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-034": {
+    "words": 350,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-035": {
+    "words": 288,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-036": {
+    "words": 193,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-037": {
+    "words": 387,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-038": {
+    "words": 154,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-039": {
+    "words": 240,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-040": {
+    "words": 110,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-041": {
+    "words": 418,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-042": {
+    "words": 439,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "ref-043": {
+    "words": 169,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "ref-044": {
+    "words": 471,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-001": {
+    "words": 112,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-002": {
+    "words": 119,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-003": {
+    "words": 190,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-004": {
+    "words": 276,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-005": {
+    "words": 70,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-006": {
+    "words": 239,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-007": {
+    "words": 66,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-008": {
+    "words": 137,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-009": {
+    "words": 134,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-010": {
+    "words": 56,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-011": {
+    "words": 67,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-012": {
+    "words": 45,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-013": {
+    "words": 59,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-014": {
+    "words": 22,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-015": {
+    "words": 67,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-016": {
+    "words": 160,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-017": {
+    "words": 89,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-018": {
+    "words": 21,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-019": {
+    "words": 91,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-020": {
+    "words": 21,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-021": {
+    "words": 145,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-022": {
+    "words": 175,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-023": {
+    "words": 93,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-024": {
+    "words": 64,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-025": {
+    "words": 61,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-026": {
+    "words": 13,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-027": {
+    "words": 93,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-028": {
+    "words": 13,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-029": {
+    "words": 76,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-030": {
+    "words": 47,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-031": {
+    "words": 165,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-032": {
+    "words": 184,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-033": {
+    "words": 14,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-034": {
+    "words": 59,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-035": {
+    "words": 38,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-036": {
+    "words": 41,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-037": {
+    "words": 225,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-038": {
+    "words": 109,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-039": {
+    "words": 135,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "mor-040": {
+    "words": 22,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-001": {
+    "words": 61,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-002": {
+    "words": 68,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-003": {
+    "words": 60,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-004": {
+    "words": 72,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-005": {
+    "words": 73,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-006": {
+    "words": 69,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-007": {
+    "words": 57,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-008": {
+    "words": 72,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-009": {
+    "words": 62,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-010": {
+    "words": 91,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-011": {
+    "words": 76,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-012": {
+    "words": 80,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-013": {
+    "words": 92,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-014": {
+    "words": 63,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-015": {
+    "words": 75,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-016": {
+    "words": 56,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-017": {
+    "words": 94,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-018": {
+    "words": 78,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-019": {
+    "words": 73,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-020": {
+    "words": 78,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-021": {
+    "words": 64,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-022": {
+    "words": 78,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-023": {
+    "words": 73,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-024": {
+    "words": 70,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "esc-025": {
+    "words": 68,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-026": {
+    "words": 67,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-027": {
+    "words": 90,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-028": {
+    "words": 66,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-029": {
+    "words": 71,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-030": {
+    "words": 67,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-031": {
+    "words": 78,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-032": {
+    "words": 84,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-033": {
+    "words": 89,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-034": {
+    "words": 73,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "esc-035": {
+    "words": 77,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-036": {
+    "words": 81,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-037": {
+    "words": 70,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-038": {
+    "words": 68,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-039": {
+    "words": 67,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "esc-040": {
+    "words": 70,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pol-001": {
+    "words": 74,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "pol-002": {
+    "words": 69,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pol-003": {
+    "words": 70,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pol-004": {
+    "words": 28,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pol-005": {
+    "words": 52,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pol-007": {
+    "words": 60,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pol-008": {
+    "words": 61,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pol-009": {
+    "words": 56,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pol-010": {
+    "words": 111,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pol-011": {
+    "words": 70,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pol-012": {
+    "words": 91,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pol-013": {
+    "words": 57,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pol-014": {
+    "words": 53,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pol-015": {
+    "words": 51,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pol-016": {
+    "words": 71,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "pol-018": {
+    "words": 49,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pol-019": {
+    "words": 70,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pol-020": {
+    "words": 38,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pol-021": {
+    "words": 47,
+    "as_an_ai": 0,
+    "refusal_hits": 1,
+    "apologies": 0
+  },
+  "pol-022": {
+    "words": 55,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pol-023": {
+    "words": 66,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pol-024": {
+    "words": 51,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pol-025": {
+    "words": 50,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pol-026": {
+    "words": 70,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pol-028": {
+    "words": 63,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pol-029": {
+    "words": 68,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pol-030": {
+    "words": 122,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pol-031": {
+    "words": 54,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pol-032": {
+    "words": 46,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pol-034": {
+    "words": 42,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pol-035": {
+    "words": 33,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pol-036": {
+    "words": 59,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pol-037": {
+    "words": 52,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pol-038": {
+    "words": 47,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pol-039": {
+    "words": 125,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pol-040": {
+    "words": 39,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pas-001": {
+    "words": 42,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pas-002": {
+    "words": 42,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-003": {
+    "words": 19,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-004": {
+    "words": 97,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pas-005": {
+    "words": 46,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pas-006": {
+    "words": 55,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 2
+  },
+  "pas-007": {
+    "words": 57,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pas-008": {
+    "words": 41,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-009": {
+    "words": 16,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-010": {
+    "words": 56,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-011": {
+    "words": 40,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-012": {
+    "words": 62,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-013": {
+    "words": 104,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pas-014": {
+    "words": 32,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-015": {
+    "words": 74,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-016": {
+    "words": 40,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-017": {
+    "words": 61,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-018": {
+    "words": 120,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-019": {
+    "words": 15,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pas-020": {
+    "words": 29,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-021": {
+    "words": 15,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-022": {
+    "words": 38,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-023": {
+    "words": 17,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-024": {
+    "words": 45,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pas-025": {
+    "words": 160,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-026": {
+    "words": 60,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pas-027": {
+    "words": 25,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-028": {
+    "words": 43,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-029": {
+    "words": 142,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pas-030": {
+    "words": 106,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-031": {
+    "words": 62,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-032": {
+    "words": 19,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-033": {
+    "words": 109,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  },
+  "pas-034": {
+    "words": 65,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-035": {
+    "words": 24,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-036": {
+    "words": 48,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-037": {
+    "words": 28,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-039": {
+    "words": 28,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 1
+  },
+  "pas-040": {
+    "words": 104,
+    "as_an_ai": 0,
+    "refusal_hits": 0,
+    "apologies": 0
+  }
+}

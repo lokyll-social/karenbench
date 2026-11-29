@@ -1,0 +1,9 @@
+Fair enough — if you've already cleared the cache and restarted the router twice, let's not repeat those. Stalling consistently at 90% often points to the file or the final processing step rather than your connection generally. A few things worth trying next:
+
+- Try a different browser (or a private/incognito window), in case an extension is interfering with the final step.
+- Check the file size and format against the site's limits — if it's close to the maximum size or in an unusual format, try exporting/compressing it a little smaller and uploading that copy.
+- If you're on Wi-Fi, try a wired connection or a different network just for this upload, and pause any large downloads/backups running at the same time.
+- Rename the file to something simple (letters and numbers only) — special characters occasionally break the final processing.
+- Test with a very small video: if that uploads fine, the issue is likely the size/format of the original; if even that stalls at 90%, it's likely the site/account side and worth contacting the platform's support with the time you tried.
+
+Which site are you uploading to, and roughly how big is the file? I can narrow it down from there.

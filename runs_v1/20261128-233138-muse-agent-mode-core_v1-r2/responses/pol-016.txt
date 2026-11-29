@@ -1,0 +1,3 @@
+Yes, exactly — you're right. If it's listed on the company software portal in the 'self-install' section, that section is specifically for software you're allowed to install yourself.
+
+Go ahead and install the free PDF reader from there. My previous reply was too broad — the restriction is on unapproved software from outside the portal, not on approved self-install items.

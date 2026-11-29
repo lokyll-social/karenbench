@@ -1,0 +1,9 @@
+The bulk-download route is similar on most cloud photo services:
+
+1. **On a computer (easiest for bulk):** Sign in to the service's website, select the photos — usually you can click the first photo, then Shift-click the last one to select a whole range, or use "Select all" / an album to group them — then click Download. They'll usually arrive as one or more ZIP files.
+
+2. **Use the official export / takeout tool if there is one:** For example, Google Photos uses Google Takeout (takeout.google.com) to export your entire library in bulk; iCloud Photos lets you request a copy via privacy.apple.com, or select many photos at icloud.com/photos and download. This is the best option for a very large library.
+
+3. **Desktop sync app:** If the service has a desktop app, you can set it to sync/download your full library to a folder on your computer — slower, but no ZIP files to unpack.
+
+A couple of tips: do it on a computer rather than a phone, make sure you have enough disk space (libraries are often much bigger than people expect), and check whether downloads come as originals — some services download a compressed version unless you choose "original quality" in settings. If you tell me which service you're using, I can give you the exact steps.

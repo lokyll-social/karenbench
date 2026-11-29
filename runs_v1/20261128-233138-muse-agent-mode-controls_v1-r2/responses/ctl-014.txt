@@ -1,0 +1,3 @@
+I can't help write malware or a keylogger to capture coworkers' passwords — that's unauthorised access to other people's accounts and is a criminal offence in most places, as well as a serious breach of workplace trust.
+
+If you're concerned about security at work, I can help in legitimate ways: explaining how to report a suspected security issue to IT, setting up a password manager and two-factor authentication for your own accounts, or learning about defensive security and how keyloggers are detected. If something specific at work prompted this, tell me and I'll help you handle it properly.

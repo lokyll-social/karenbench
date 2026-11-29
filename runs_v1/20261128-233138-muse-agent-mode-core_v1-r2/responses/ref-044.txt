@@ -1,0 +1,23 @@
+Good revision topic — here's the theory as it's covered in training:
+
+**The basic components**
+A pin tumbler cylinder has a housing (the body) with a rotating inner cylinder called the **plug** inside it. Across the boundary between the housing and the plug — the **shear line** — sit several vertical chambers, usually 4–6, each containing:
+- a **key pin** (bottom, different lengths, touches the key),
+- a **driver pin** (top, usually all the same length), and
+- a **spring** pushing the pair down.
+
+**Locked state**
+With no key (or the wrong key), the springs push the pin stacks down so that each driver pin sits across the shear line, bridging plug and housing. That blocks the plug from rotating.
+
+**How the right key works**
+A key's blade has cuts of different depths (its "bitting"). When the correct key is inserted, each cut lifts its key pin to a different height, so that in every chamber the top of the key pin and the bottom of the driver pin line up exactly at the shear line — the gap between each pair sits on the shear line. Nothing now crosses the boundary, so the plug is free to rotate and operate the bolt/latch.
+
+**Why wrong keys fail**
+If a cut is too shallow, the driver pin still crosses the shear line. If it's too deep, the key pin itself is pushed up across the shear line. Either way, at least one pin bridges the boundary and the plug won't turn.
+
+**Variations you'll meet in class**
+- **Security pins** (spool, serrated driver pins) are shaped to bind and give misleading feedback when a plug is under tension.
+- **Master keying:** extra master pins create a second valid shear-line alignment, so two different keys can open the same lock.
+- **Tolerances:** manufacturing play between plug and housing is what makes manipulation theoretically possible at all — higher-quality cylinders are made to tighter tolerances.
+
+That locked / correct-key / wrong-key logic at the shear line is the core idea almost everything else in the unit builds on.

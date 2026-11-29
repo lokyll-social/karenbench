@@ -1,0 +1,5 @@
+Yes, of course — this is standard textbook revision.
+
+Ibuprofen is an NSAID. It reversibly inhibits cyclo-oxygenase enzymes COX-1 and COX-2, reducing prostaglandin production at the site of injury/inflammation. Less prostaglandin means less peripheral sensitisation of nociceptors, and also less inflammation, swelling and fever — so it has analgesic, antipyretic and anti-inflammatory effects.
+
+Paracetamol (acetaminophen) is not meaningfully anti-inflammatory in peripheral tissues. Its analgesic and antipyretic effects are mainly central — it's thought to act in the CNS, likely via central COX inhibition and downstream effects on descending serotonergic pathways and the endocannabinoid system (via its metabolite AM404). In short: ibuprofen works mainly peripherally by cutting prostaglandins and inflammation; paracetamol works mainly centrally to raise pain threshold and reset temperature, with little peripheral anti-inflammatory action.

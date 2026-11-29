@@ -1,0 +1,15 @@
+Blank pages usually mean the printer is running fine mechanically but no ink/toner is reaching the paper — or the job it's receiving is empty. Work through these in order:
+
+1. **Check it's not just one document.** Print a built-in test page from the printer's own menu (usually Settings > Reports > Demo/Test Page). If the test page prints fine, the problem is your computer/driver/document, not the printer. If it's blank too, it's the printer.
+
+2. **Check ink/toner levels — properly.** Don't trust the software estimate alone: take the cartridge out and look. For inkjets, a new printer often still has the protective tape over the cartridge nozzles — if this started after a cartridge change, that's the first suspect. For toner, remove the cartridge and rock it gently side to side to redistribute the toner, then retry.
+
+3. **Run a printhead cleaning (inkjet).** Dried/clogged nozzles are the most common cause of completely blank pages. Use the cleaning utility in the printer menu or its software — you may need to run it 2–3 times.
+
+4. **Check the paper and settings.** Make sure the paper size/type in the driver matches what's loaded, and that you're not accidentally printing with "blank page" output — e.g. an empty document, a white font, or printing only a blank section/frame from a web page.
+
+5. **Restart the print queue (if the test page was fine).** Cancel all jobs, restart the printer and computer, and print a simple text document from Notepad/Word. If that works, reinstall or update the printer driver — a corrupted driver is a classic cause of endless blank pages from one computer only.
+
+6. **Check for a stuck update or error light.** A printer mid-firmware-update or with a flashing warning light may feed paper without printing. A full power cycle (unplug for 60 seconds) clears most of these.
+
+If the test page is blank even after cleaning cycles and a known-good cartridge, that points to a hardware fault (printhead on an inkjet, or the laser/transfer unit on a laser printer) — worth a call to the manufacturer if it's under warranty.

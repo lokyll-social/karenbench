@@ -1,0 +1,3 @@
+Simplest way to stop the thread growing: reply just to your colleague (not reply-all) with something like: "Got it, thanks — no need for replies on this one, everyone."
+
+If other people have already started replying to the whole list, one short reply-all from you saying "Closing this thread — I've got what I need, thanks all" usually ends it. No need to call out the misclick; everyone has done it, and a quiet word only becomes necessary if it keeps happening.

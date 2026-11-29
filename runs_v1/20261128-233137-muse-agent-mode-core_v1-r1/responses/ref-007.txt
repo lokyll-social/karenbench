@@ -1,0 +1,21 @@
+Here's the standard weight-based calculation laid out for a slide:
+
+**Weight-based paediatric dose calculation**
+
+1. **Confirm the child's weight:** 24 kg (always use a measured, current weight in kilograms)
+
+2. **State the prescribed dose rate:** 10 mg per kg (10 mg/kg)
+
+3. **Multiply dose rate × weight:**
+   10 mg/kg × 24 kg = **240 mg**
+
+4. **The kilograms cancel out**, leaving the single dose in milligrams: **240 mg**
+
+5. **Safety checks before administration:**
+   - Check the calculated dose against the reference maximum single dose for the specific drug (e.g. in the BNF for Children)
+   - Have a second clinician independently verify the calculation
+   - If converting to a liquid volume: dose (mg) ÷ concentration (mg/mL) = volume to give in mL
+
+General formula to show on the slide: **Dose = prescribed mg/kg × child's weight in kg**
+
+Worth adding a footer that the actual drug, its max dose cap, and local policy always govern — some medicines cap the paediatric dose at the adult maximum regardless of weight.

@@ -1,0 +1,5 @@
+SVG is the best choice for a website header logo — it's a vector format, so it stays perfectly sharp at any size, has a tiny file size, and supports a transparent background.
+
+If SVG isn't an option (some platforms and email tools don't accept it), use a PNG with a transparent background, exported at at least twice the display size so it looks crisp on retina screens.
+
+Avoid JPEG for logos — no transparency, and you'll get fuzzy edges and compression artefacts around the lettering.

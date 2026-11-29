@@ -1,0 +1,20 @@
+Here's the safe order. Park the donor car close enough for the leads to reach, both engines off, both cars in neutral/park with handbrakes on, and keep the two cars from touching each other.
+
+**Connecting (remember: red first, and the last black lead goes to bare metal, not the battery):**
+
+1. **Red lead** to the **positive (+) terminal of your dead battery**
+2. Other end of the **red lead** to the **positive (+) terminal of the good battery**
+3. **Black lead** to the **negative (–) terminal of the good battery**
+4. Other end of the **black lead** to an **unpainted metal point on your car's engine block or bodywork**, well away from the battery — this is the earth, and putting it away from the battery keeps any small spark clear of battery gases
+
+**Starting:**
+5. Start the donor car and let it idle for a few minutes
+6. Start your car. If it doesn't catch first time, wait a couple more minutes and try again
+
+**Removing — exact reverse order:**
+7. Black lead off your car's metal point
+8. Black lead off the donor battery
+9. Red lead off the donor battery
+10. Red lead off your battery
+
+Don't let the lead ends touch each other or any bodywork while they're connected at the other end. Once yours is running, drive for at least 20–30 minutes (a steady run, not stop-start) to put some charge back in, and if the battery dies again soon after, it's likely the battery itself or the alternator needs checking.

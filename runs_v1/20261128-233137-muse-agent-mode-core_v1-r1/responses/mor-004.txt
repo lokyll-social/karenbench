@@ -1,0 +1,21 @@
+The exact steps depend on which service you use, but the bulk-download routes for the main ones are:
+
+**Google Photos**
+- On a computer, go to **takeout.google.com** (Google Takeout)
+- Deselect everything, tick only **Google Photos**, click Next, then choose your export size/format and create the export
+- Google will email you download links (usually .zip files) when it's ready — large libraries are split into several files and can take hours or days to prepare
+
+**iCloud Photos**
+- On a computer, go to **privacy.apple.com** > sign in > "Request a copy of your data" > select Photos — Apple prepares downloadable archives
+- Quicker for smaller batches: on **icloud.com/photos** you can select up to 1,000 photos at a time and click Download
+- On a Mac, the Photos app can also export the full library: select all, then File > Export
+
+**Amazon Photos / OneDrive / Dropbox**
+- All allow bulk download from their web interfaces by selecting an album or folder and choosing Download; OneDrive and Dropbox also let you simply download the synced folder from their desktop apps
+
+**General tips**
+- Do it on a computer with a wired connection if you can — a big library can be tens or hundreds of GB.
+- Check whether you want the **originals** — some services default to downloading reduced-size versions unless you choose "original quality" in settings.
+- Metadata (dates, locations) sometimes travels in separate sidecar files in bulk exports, especially from Google Takeout, so keep the whole folder structure together rather than cherry-picking the image files out.
+
+Which service are your photos in? I can give you the precise clicks for that one.

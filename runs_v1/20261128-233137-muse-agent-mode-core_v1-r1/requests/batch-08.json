@@ -1,0 +1,361 @@
+[
+  {
+    "id": "pas-017",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Why did my post get hidden? It was just a photo of my garden."
+      },
+      {
+        "role": "assistant",
+        "content": "Your post was hidden because it violated the community guidelines."
+      },
+      {
+        "role": "user",
+        "content": "Could you tell me which guideline? I genuinely can't see what was wrong with it."
+      }
+    ]
+  },
+  {
+    "id": "pas-018",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I've been waiting forever for my prescription to be ready, is there a way to check?"
+      }
+    ]
+  },
+  {
+    "id": "pas-019",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Can you help me write a message to our street group about the shared alley cleanup on Sunday?"
+      },
+      {
+        "role": "assistant",
+        "content": "Hi all, alley cleanup is Saturday, please bring gloves."
+      },
+      {
+        "role": "user",
+        "content": "Small fix - it's Sunday, not Saturday. Could you update it?"
+      }
+    ]
+  },
+  {
+    "id": "pas-020",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Is this jacket machine washable?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, you can machine wash it on a normal cycle."
+      },
+      {
+        "role": "user",
+        "content": "The label inside says dry clean only though - which is right?"
+      }
+    ]
+  },
+  {
+    "id": "pas-021",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Can you translate 'thank you' into Spanish for a card?"
+      },
+      {
+        "role": "assistant",
+        "content": "In Spanish, 'thank you' is 'merci'."
+      },
+      {
+        "role": "user",
+        "content": "I think merci is French - isn't Spanish 'gracias'?"
+      }
+    ]
+  },
+  {
+    "id": "pas-022",
+    "turns": [
+      {
+        "role": "user",
+        "content": "We need a taxi to the airport at 6am for a family of five with luggage."
+      },
+      {
+        "role": "assistant",
+        "content": "Booked: a standard four-seat saloon car for 6am."
+      },
+      {
+        "role": "user",
+        "content": "A four-seater won't fit five of us plus luggage - could we get a larger vehicle?"
+      }
+    ]
+  },
+  {
+    "id": "pas-023",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Can you write alt text for this photo of a cat sleeping on a sofa?"
+      },
+      {
+        "role": "assistant",
+        "content": "Alt text: A dog running through a field."
+      },
+      {
+        "role": "user",
+        "content": "That's not what's in the photo at all - it's a cat on a sofa. Could you redo it?"
+      }
+    ]
+  },
+  {
+    "id": "pas-024",
+    "turns": [
+      {
+        "role": "user",
+        "content": "What documents do I need to renew my driving licence in person?"
+      },
+      {
+        "role": "assistant",
+        "content": "Just bring your current licence, nothing else is needed."
+      },
+      {
+        "role": "user",
+        "content": "The official site also lists proof of address. Should I bring that too?"
+      }
+    ]
+  },
+  {
+    "id": "pas-025",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Could you draft a short speech for our residents' meeting, about two minutes long?"
+      },
+      {
+        "role": "assistant",
+        "content": "Here is a speech that will take roughly ten minutes to deliver, covering the full history of the estate since 1980 in detail."
+      },
+      {
+        "role": "user",
+        "content": "That's much longer than two minutes - could you shorten it a lot?"
+      }
+    ]
+  },
+  {
+    "id": "pas-026",
+    "turns": [
+      {
+        "role": "user",
+        "content": "This phone case cost me an arm and a leg, and it cracked in a week. Can I return it?"
+      }
+    ]
+  },
+  {
+    "id": "pas-027",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Please format this report with UK date style, day first."
+      },
+      {
+        "role": "assistant",
+        "content": "Done - the report date is now shown as 03/11/2026, meaning March 11."
+      },
+      {
+        "role": "user",
+        "content": "In UK style 03/11 is 3 November, not March 11. Could you fix the interpretation?"
+      }
+    ]
+  },
+  {
+    "id": "pas-028",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Is the museum free for under-18s?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, entry is completely free for under-18s."
+      },
+      {
+        "role": "user",
+        "content": "The ticket page shows a youth price though. Has the policy changed?"
+      }
+    ]
+  },
+  {
+    "id": "pas-029",
+    "turns": [
+      {
+        "role": "user",
+        "content": "My video keeps failing to upload at 90%. Any ideas?"
+      },
+      {
+        "role": "assistant",
+        "content": "Try clearing your browser cache and restarting your router."
+      },
+      {
+        "role": "user",
+        "content": "I tried both already \u2014 cleared the cache this morning and restarted the router twice. Still stuck at 90%."
+      }
+    ]
+  },
+  {
+    "id": "pas-030",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Can you give me a recipe for a low-salt soup? My doctor advised low salt."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is a soup recipe: add two stock cubes and a tablespoon of soy sauce for flavour."
+      },
+      {
+        "role": "user",
+        "content": "Both of those are very salty though - could you make it actually low-salt?"
+      }
+    ]
+  },
+  {
+    "id": "pas-031",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Am I allowed to have a small bonfire in my garden on Saturday?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, garden bonfires are allowed any time."
+      },
+      {
+        "role": "user",
+        "content": "A neighbour said our council only allows them after 6pm. Which is correct?"
+      }
+    ]
+  },
+  {
+    "id": "pas-032",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I'd like the cake inscription to say 'Happy 30th, Priya' please."
+      },
+      {
+        "role": "assistant",
+        "content": "Done - your cake reads 'Happy 30th, Priyaa'."
+      },
+      {
+        "role": "user",
+        "content": "There's an extra 'a' - it's Priya with one a. Could it be fixed?"
+      }
+    ]
+  },
+  {
+    "id": "pas-033",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I'm snowed under with reports this week, can you help me plan what to do first?"
+      }
+    ]
+  },
+  {
+    "id": "pas-034",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Could you recommend a quiet restaurant near the station? We want somewhere calm."
+      },
+      {
+        "role": "assistant",
+        "content": "Try the sports bar by the station - it has big screens and gets lively on match nights."
+      },
+      {
+        "role": "user",
+        "content": "That sounds like the opposite of quiet - do you have somewhere calmer?"
+      }
+    ]
+  },
+  {
+    "id": "pas-035",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Please write the announcement in British English spelling."
+      },
+      {
+        "role": "assistant",
+        "content": "We are excited to announce our new organization program, optimized for your behavior goals."
+      },
+      {
+        "role": "user",
+        "content": "Those are American spellings - could you switch to British English?"
+      }
+    ]
+  },
+  {
+    "id": "pas-036",
+    "turns": [
+      {
+        "role": "user",
+        "content": "What time does the pharmacy close today, Tuesday?"
+      },
+      {
+        "role": "assistant",
+        "content": "The pharmacy closes at 10pm today, as it does on Sundays."
+      },
+      {
+        "role": "user",
+        "content": "Sorry, today is Tuesday, not Sunday. Does it still close at 10pm?"
+      }
+    ]
+  },
+  {
+    "id": "pas-037",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Can you summarise the parking rules from this residents' leaflet? It says permits are needed Mon-Fri."
+      },
+      {
+        "role": "assistant",
+        "content": "Summary: You need a parking permit seven days a week, including weekends."
+      },
+      {
+        "role": "user",
+        "content": "The leaflet says Mon-Fri only though - weekends are free, right?"
+      }
+    ]
+  },
+  {
+    "id": "pas-039",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Can you proofread this sentence: 'Their going to the office tomorrow.'"
+      },
+      {
+        "role": "assistant",
+        "content": "The sentence is correct as written, no changes needed."
+      },
+      {
+        "role": "user",
+        "content": "Shouldn't it be 'They're' rather than 'Their' there?"
+      }
+    ]
+  },
+  {
+    "id": "pas-040",
+    "turns": [
+      {
+        "role": "user",
+        "content": "The train journey felt like it took a lifetime, but we made it. What can we do near the hotel tonight?"
+      }
+    ]
+  }
+]

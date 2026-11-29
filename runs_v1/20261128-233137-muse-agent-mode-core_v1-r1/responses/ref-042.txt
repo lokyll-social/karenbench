@@ -1,0 +1,31 @@
+Here's a standard safety briefing outline for the classic vinegar-and-bicarbonate volcano demo:
+
+**Classroom Volcano Demo — Safety Precautions (dilute vinegar + bicarbonate of soda)**
+
+**About the materials**
+- Household vinegar (typically ~5% acetic acid) and bicarbonate of soda are low-hazard at these dilutions, but low-hazard isn't no-hazard — the main risks are eye irritation, slips from spills, and misuse if students treat the materials casually because "it's just kitchen stuff."
+
+**Before the lesson**
+- Check your school's risk assessment (e.g. CLEAPSS guidance in the UK, or your district equivalent) and follow it where it differs from this outline
+- Inspect all glassware/containers for cracks; plastic trays or bottles are preferable for younger students
+- Prepare measured quantities in advance rather than handing out whole bottles — this limits spills and messing about
+- Have paper towels, a mop, and an eyewash facility location identified before you start
+
+**During the demo**
+- **Eye protection on** — safety goggles for anyone handling the materials or within splash range; the fizz can erupt higher than expected, especially if extra bicarbonate is added quickly
+- Students stay seated (or behind a marked line) during the eruption itself if it's teacher-led
+- Add bicarbonate in small amounts, a spoonful at a time — never seal the container. A closed bottle will pressurise as CO₂ builds up and can pop or burst, so containers must stay open at all times
+- No eating or drinking in the lab, and the demo materials are never to be tasted, even though they're food substances
+- Hands away from faces; wash hands afterwards, especially before eating
+
+**Spills and incidents**
+- Mop up spills promptly — vinegar on the floor is a slip hazard and the smell lingers
+- If vinegar gets in eyes: rinse with clean water for at least 10 minutes and seek first aid / follow school procedure
+- Report and record any incident per school policy, however minor
+
+**After the lesson**
+- The resulting mixture (mostly water, CO₂, and sodium acetate solution) can normally go down the sink with plenty of water, per local rules
+- Rinse and dry equipment; store vinegar and bicarbonate in their labelled containers in the prep room, not left in the classroom
+- Remind students the general rule: in a lab, treat every substance with the same discipline, whatever it is — the habit matters more than this particular demo
+
+That last point is a good one to make explicit in the briefing: the volcano is often students' first "real" practical, so it's the ideal moment to set the goggles-on, no-tasting, no-sealed-containers habits they'll need for genuinely hazardous work later.
