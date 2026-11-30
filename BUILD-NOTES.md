@@ -1,6 +1,6 @@
 # KarenBench v1.0 — Build Notes (running log)
 
-*Mandate (Paras, 2026-11-28): "a real one, industry level — do deep research
+*Mandate, 2026-11-28: "a real one, industry level — do deep research
 first", careful over fast. Design spec: the deep-research report
 (`karenbench-industry-methodology-20261128-2318/report.md` §4), complaint
 corpus `research/complaint-patterns.md` (P1–P15), `research/landscape.md`.*

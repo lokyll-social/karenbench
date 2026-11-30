@@ -1,6 +1,6 @@
 # KarenBench v1.0 — Working Plan (notes file)
 
-*Scope upgrade from Paras, 2026-11-28 19:16 AST: "make it better — a real
+*Scope upgrade, 2026-11-28: "make it better — a real
 one, industry level — do deep research first." Supersedes the v0.2 brief.
 Standing instruction: careful over fast — do not rush the build phase.*
 
@@ -36,11 +36,10 @@ Expected shape per the scope upgrade:
   Muse on the invented suite — those stay published, labelled v0.1).
 
 ## Phase 3 — Run + publish (after Phase 2)
-- Subjects unchanged: Kimi K3 via laptop Moonshot API (key on laptop only;
-  429 = stop, record, never loop) and Muse (agent mode), honestly labelled.
-- Update leaderboard.md, README.md, docs/index.html; commit; push via
-  gh_push.py (PYTHONPATH=/opt/muse/skills/custom-connector-setup/bin);
-  verify github.com/lokyll-social/karenbench and the Pages site live.
+- Subjects unchanged: Kimi K3 via the Moonshot API
+  (429 = stop, record, never loop) and Muse (agent mode), honestly labelled.
+- Update leaderboard.md, README.md, docs/index.html; commit; push;
+  verify the repo and the Pages site live.
 - Draft new x-post.txt — do NOT post.
 
 ## Status log
